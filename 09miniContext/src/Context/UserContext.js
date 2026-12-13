@@ -8,11 +8,12 @@ export default UserContext;
 // thus every context is a provider as basically it is providing a variable
 
 // now all comps can get direct access of any state through UserContext
-<UserContext>
+/*
+{<UserContext>
 <Login/>
 <Card>
   <Data/>
 </Card>
 </UserContext>
-
-
+}
+*/
