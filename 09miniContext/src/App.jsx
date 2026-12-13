@@ -1,6 +1,6 @@
 import './App.css'
-import Login from '/Components/Login'
-import Profile from '/Components/Profile'
+import Login from './Components/login'
+import Profile from './Components/profile'
 import UserContextProvider from './Context/UserContextProvider'
 
 function App() {
